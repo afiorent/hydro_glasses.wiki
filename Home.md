@@ -1,11 +1,14 @@
 Welcome to the hydro_glasses wiki!
 # hydro_glasses
 
-**hydro_glasses** is a versatile Python toolkit for analyzing the lattice dynamics and hydrodynamic properties of glasses. It provides a set of tools to compute (hydrodynamical) spectra, making it a swiss-knife solution for researchers and practitioners working with disordered materials.
+**hydro_glasses** is a versatile Python toolkit for analyzing the lattice dynamics and hydrodynamic properties of glasses. It provides a suite of tools to compute (hydrodynamic) spectra, making it a Swiss Army knife for researchers and practitioners working with disordered materials.
+
+In recent years, hydrodynamic spectra have emerged as a key ingredient for computing the bulk limit of lattice thermal conductivity in glasses. This is achieved by evaluating the **propagon** contribution to thermal conductivity, which can be computed using the `hydrodynamic.py` module.
 
 ## Features
 
 - Compute hydrodynamical spectra for glasses
+- Compute propagons contribution to lattice thermal conductivity (Quasi-Harmonic Green-Kubo theory)
 - Analyze lattice dynamics
 - Modular and extensible Python codebase
 
