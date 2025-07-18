@@ -42,6 +42,8 @@ The **Vibrational Dynamical Structure Factor (VDSF)** characterizes the vibratio
 > 📌 For large supercells or glassy systems, the **Haydock-Lanczos method** is strongly recommended for performance and scalability.
 
 ---
+> Important:
+As explained in the main reference (DOI: 10.1103/PhysRevB.109.224202), the **Haydock-Lanczos method** returns $\frac{2\pi}{|\omega|}[S_b(\omega,Q)+S_b(-\omega,Q)]$, where S_b is the VDSF for polarization b as computed from the direct diagonalization. To directly obtain the linewidth from this spectrum, the 'DHO' fitting function is suggested instead of the 'Lorentzian' one. The compatibility between the two methods is showcased in the examples.
 
 ## 🌡️ Hydrodynamic Extrapolation
 
